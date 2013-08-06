@@ -1,5 +1,3 @@
-### Getting Started
-
 If this is your first attempt at building a game using this game engine, there are a few items you will want to be familiar with before diving in.  
 
 ### Example Game and Game Builds
