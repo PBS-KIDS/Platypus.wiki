@@ -1,3 +1,3 @@
-* [Getting-Started](getting-started)
-* [Guides](guides)
-* [Reference](reference)
+* [Getting-Started](wiki/getting-started)
+* [Guides](wiki/guides)
+* [Reference](wiki/reference)
