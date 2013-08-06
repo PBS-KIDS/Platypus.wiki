@@ -1,3 +1,3 @@
-[Getting-Started](getting-started)
-[Guides](guides)
-[Reference](reference)
+* [Getting-Started](getting-started)
+* [Guides](guides)
+* [Reference](reference)
