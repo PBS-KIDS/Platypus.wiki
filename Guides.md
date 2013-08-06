@@ -1,0 +1,44 @@
+### Getting Started
+
+If this is your first attempt at building a game using this game engine, there are a few items you will want to be familiar with before diving in.  
+
+### Example Game and Game Builds
+
+The Platypus framework comes with a very simple example game to start a project from. There are more robust examples of the engine functionality at [PUT LINK TO EXAMPLE GAMES HERE](#). The default example game can be viewed at /game/template.html (you must use a simple web server on your local computer such as WAMP, MAMP, etc) and can be built for debugging and deployment by following the instructions at [PUT LINK TO BUILD INSTRUCTIONS HERE](#). This game is entirely defined by the information included in the /game/ and /engine/ folders, so editing the example data is a quick and easy way to see how changing certain entities and components affect the game.
+
+### Structure
+
+The Platypus source contains three directories, and a fourth directory will be added by the build tools on your first compilation:
+/builds/ (created at compilation)
+/engine/
+/game/
+/tools/
+
+The /builds/ directory will contain the various game builds created by running the compilation scripts in /tools/. The default builds are /builds/debug/ for debugging and /builds/game/ for deployment. The /engine/ directory contains core game engine source code that does not normally need to be edited to make a game.
+The /game/ folder contains all of the code, assets, configurations and level maps necessary to implement a particular game. Finally, the /tools/ directory contains scripts that compile the game source, optimize images and many other things necessary to deployment and debugging of your game.
+
+
+
+
+
+Note that there are distinct layers of difficulty in making a new game. Below they are divided into “Easy” and “Intermediate”. “Easy” is any process that does not require actual coding and can be completed by editing settings files (JSON files in the PROJECT/game/ folder) or from within the Tiled Level Editor.
+
+All Guides
+
+Easy
+Game-Structure
+Create-A-Scene
+Create-A-Layer
+Create-An-Entity
+Use-Tiled
+Handle-Input
+All-About-Collision
+Setting-Up-The-Camera
+Compile-The-Game
+Create-Config-JSON
+Creating-Mobile-Audio-Tracks
+Intermediate
+Create-A-Component
+How-Messaging-Works
+How-To-Draw-Your-Sprites
+Debug-Features
