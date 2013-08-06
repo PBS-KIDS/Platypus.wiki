@@ -3,7 +3,9 @@ Note that there are distinct layers of difficulty in making a new game. Below th
 All Guides
 
 Easy
+
 [Getting Started](Getting-Started) All new engine users should start here.
+
 Game-Structure
 Create-A-Scene
 Create-A-Layer
