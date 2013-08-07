@@ -18,10 +18,10 @@ The Platypus framework comes with a very simple example game to start a project 
 ### Structure
 
 The Platypus source contains three directories, and a fourth directory will be added by the build tools on your first compilation:
-/builds/ (created at compilation)
-/engine/
-/game/
-/tools/
+* /builds/ (created at compilation)
+* /engine/
+* /game/
+* /tools/
 
 The /builds/ directory will contain the various game builds created by running the compilation scripts in /tools/. The default builds are /builds/debug/ for debugging and /builds/game/ for deployment. The /engine/ directory contains core game engine source code that does not normally need to be edited to make a game.
 The /game/ folder contains all of the code, assets, configurations and level maps necessary to implement a particular game. Finally, the /tools/ directory contains scripts that compile the game source, optimize images and many other things necessary to deployment and debugging of your game.
