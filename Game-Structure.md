@@ -6,11 +6,11 @@ The Game object is the root object used when creating a game with the Platypus E
 
 ### Scene
 
-Scenes created from the Scene class are the next object in the hierarchy of the game. Scenes are best thought of as the mutually exclusive phases of the game (e.g. main menu, gameplay, etc.). There is only one scene active at a time and when a scene is not active, it is unloaded. A scene contains one or more layers and sends a ‘tick’ to each layer when it receives a ‘tick’ from the game. Scene definitions consist of a list of layer entities. These layers will load or not depending on the filters in the layer definition (see the Layer section below for more information).
+Scenes created from the Scene class are the next object in the hierarchy of the game. Scenes are best thought of as the mutually exclusive phases of the game (e.g. main menu, gameplay, etc.). There is only one scene active at a time and when a scene is not active, it is unloaded. A scene contains one or more layers and sends a ‘tick’ to each layer when it receives a ‘tick’ from the game. Scene definitions consist of a list of layer entities. These layers will load or not depending on the filters in the layer definition (see the [Layer](wiki/layer) section below for more information).
 
-Examples of scene definitions can be found in project/src/data/scenes/. For more on making a scene, check out Create-A-Scene.
+Examples of scene definitions can be found in [game/scenes/](https://github.com/PBS-KIDS/Platypus/tree/master/game/scenes) . For more on making a scene, check out [Create A Scene](wiki/create-a-scene).
 
-Entity
+### Entity
 
 Entities created from the Entity class make up the rest of the game structure. Entities are objects that contain a collection of components. The entity object does very little other than bind the components together and handle communication between them. The entity broadcasts any messages it receives to all of its components.
 
