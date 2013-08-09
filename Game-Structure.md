@@ -28,9 +28,9 @@ Layer definitions are unique in that they include a ‘filter’. The filter det
 
 Examples of layer definitions include can be found in embedded in scene definitions like [game/scenes/menu.json](https://github.com/PBS-KIDS/Platypus/blob/master/game/scenes/menu.json) and included separately as unique entity definitions in [game/entities/](https://github.com/PBS-KIDS/Platypus/tree/master/game/entities) such as action-layer.json, desktop-interface-layer.json, multitouch-interface-layer.json, and touch-interface-layer.json.
 
-Handler
+### Handler
 Handlers are components that regulate the functionality of an entity (e.g. making sure all the logic components are updated). When an entity is added to a layer, handlers receive notice of the new entity and check to see if it accepts certain messages that the handler controls. If so, the handler keeps a reference of the entity to communicate with it later. The order of the handlers in the layer entity definition determine the order in which they receive ticks.
 
-An example of a handler is the Handler-Render. The handler-render component looks for entities that accept the ‘handle-render’ and ‘handle-render-load’ messages. If an entity does, this handler keeps an internal reference to the entity. Then, each time the handler-render component receives a tick from the layer, it sends a ‘handle-render’ message to the entities for which it has a reference.
+An example of a handler is the [Handler-Render](wiki/handler-render). The handler-render component looks for entities that accept the ‘handle-render’ and ‘handle-render-load’ messages. If an entity does, this handler keeps an internal reference to the entity. Then, each time the handler-render component receives a tick from the layer, it sends a ‘handle-render’ message to the entities for which it has a reference.
 
 Other examples of handlers include the Handler-Logic and Handler-Controller components.
