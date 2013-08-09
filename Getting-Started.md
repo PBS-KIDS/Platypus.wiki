@@ -13,7 +13,7 @@ You should see the simple included example level!
 
 ### Making A Game
 
-After you've edited the example level, you'll want to get started implementing more functionality, adding your own assets and 
+After you've edited the example level, you'll want to get started implementing more functionality, adding your own assets and testing your game. You can find examples of how to use all the different aspects of the framework in the GUIDES section, as well as documentation on the various framework components in the REFERENCE section.
 
 
 
