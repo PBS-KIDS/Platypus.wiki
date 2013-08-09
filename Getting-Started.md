@@ -22,7 +22,7 @@ After you've edited the example level, you'll want to get started implementing m
 
 The Platypus framework comes with a very simple example game to start a project from. There are more robust examples of the engine functionality at [PUT LINK TO EXAMPLE GAMES HERE](#). The default example game can be viewed at /game/template.html (you must use a simple web server on your local computer such as WAMP, MAMP, etc) and can be built for debugging and deployment by following the instructions at [PUT LINK TO BUILD INSTRUCTIONS HERE](#). This game is entirely defined by the information included in the /game/ and /engine/ folders, so editing the example data is a quick and easy way to see how changing certain entities and components affect the game.
 
-### Structure
+### Directory Structure
 
 The Platypus source contains three directories, and a fourth directory will be added by the build tools on your first compilation:
 * /builds/ (created at compilation)
