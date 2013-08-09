@@ -13,7 +13,7 @@ You should see the simple included example level!
 
 ### Making A Game
 
-After you've edited the example level, you'll want to get started implementing more functionality, adding your own assets and testing your game. The next logical place to look for information is the [Game Structure](wiki/game-structure) article. After you've read that, you can find examples of how to use all the different aspects of the framework in the [Guides](wiki/guides) section, as well as documentation on the various framework components in the [Reference](wiki/reference) section.
+After you've edited the example level, you'll want to get started implementing more functionality, adding your own assets and testing your game. The next logical place to look for information is the [Game Structure](wiki/Game-Structure) article. After you've read that, you can find examples of how to use all the different aspects of the framework in the [Guides](wiki/guides) section, as well as documentation on the various framework components in the [Reference](wiki/reference) section.
 
 
 
