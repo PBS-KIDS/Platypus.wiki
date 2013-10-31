@@ -30,6 +30,8 @@ In this example we have two normal audio files for desktop devices and the m4aCo
 
 Once this definition is created, the audio can be referred to in code by the **id** (in this case 'power-up') in all versions of the game with the engine handling how the audio is played.
 
+There are some automated tools available for assembling audio sprites, though the JSON output would need to be edited to match the above example. One such tool is [AudioSprite](https://github.com/tonistiigi/audiosprite)
+
 #iOS devices are persnickety about the types of audio they will play
 We've had some difficulties getting audio file types playing on iOS devices despite the fact that they are supported by the Safari browser. The only audio file type we've been able to run on iOS safari is m4a created/converted in iTunes **on an Apple device**. That last bit is important, creating the same file in iTunes on a Windows machine produced an audio file that wouldn't  play in iOS Safari.
 
