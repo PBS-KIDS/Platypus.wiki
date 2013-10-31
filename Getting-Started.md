@@ -2,7 +2,7 @@ If this is your first attempt at building a game using this game engine, there a
 
 ### Platypus Overview
 
-The Platypus game framework allows rapid development of 2D tile based games such as [platformers](http://en.wikipedia.org/wiki/Platform_game). Levels maps are edited using the free [Tiled Map Editor](http://www.mapeditor.org/) and the framework contains plenty of functionality to start authoring levels out of the box, such as prebuilt entities for the player, bad guys, portals, menus and much more. Once you have the engine downloaded and working, check out the [examples](wiki/Examples) to see what is available.
+The Platypus game framework allows rapid development of 2D tile based games such as [platformers](http://en.wikipedia.org/wiki/Platform_game). Levels maps are edited using the free [Tiled Map Editor](http://www.mapeditor.org/) and the framework contains plenty of functionality to start authoring levels out of the box, such as prebuilt entities for the player, bad guys, portals, menus and much more. Once you have the engine downloaded and working, check out the [examples](Examples) to see what is available.
 
 To get the included example game up and running:
 * Clone or download the Platypus source.
