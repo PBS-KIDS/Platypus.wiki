@@ -2,7 +2,7 @@ Note that there are distinct layers of difficulty in making a new game. Below th
 
 All Guides
 
-Easy
+###Easy
 
 * [Getting Started](Getting-Started) All new engine users should start here.
 * [[Game-Structure]]
@@ -17,7 +17,7 @@ Easy
 * [[Create-Config-JSON]]
 * [[Creating-Mobile-Audio-Tracks]]
 
-##Intermediate
+###Intermediate
 * [[Create-A-Component]]
 * [[How-Messaging-Works]]
 * [[How-To-Draw-Your-Sprites]]
