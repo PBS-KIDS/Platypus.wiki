@@ -1,1 +1,1 @@
-[Mookie Platformer Example](https://github.com/PBS-KIDS/Platypus)
+[Mookie Platformer Example](https://github.com/PBS-KIDS/Platypus) - Contains examples of many components and entities, as well as performance tests for map sizes and large numbers of entities.
