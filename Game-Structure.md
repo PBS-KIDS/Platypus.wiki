@@ -2,7 +2,7 @@ There are a few objects types that make up the Platypus engine. What are they an
 
 ### Game
 
-The Game object is the root object used when creating a game with the Platypus Engine. There should only be one game object. It is created in [/engine/main.js](https://github.com/PBS-KIDS/Platypus/blob/master/engine/main.js) once all the assets are loaded. The game object receives ticks from the CreateJS timer which it passes on to the scene. The game handles loading the scene object and transitioning between scenes. The first scene that the game will load as well as other global game settings are set in a configuration file (see [Create Config JSON](wiki/create-config-json)).
+The Game object is the root object used when creating a game with the Platypus Engine. There should only be one game object. It is created in [/engine/main.js](https://github.com/PBS-KIDS/Platypus/blob/master/engine/main.js) once all the assets are loaded. The game object receives ticks from the CreateJS timer which it passes on to the scene. The game handles loading the scene object and transitioning between scenes. The first scene that the game will load as well as other global game settings are set in a configuration file (see [Create Config JSON](create-config-json)).
 
 ### Scene
 
