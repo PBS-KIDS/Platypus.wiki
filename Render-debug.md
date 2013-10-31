@@ -2,7 +2,7 @@
 This component is attached to entities that will appear in the game world. It serves two purposes. First, it displays a rectangle that indicates location of the object. By default it uses the specified position and dimensions of the object (in grey), if the object has a collision component it will display the AABB of the collision shape (in pink). If the entity has a [[Collision-Group]] component, a green rectangle will be drawn showing the collision group. The render-debug component also allows the user to right-click on the rendered rectangle and the [[Entity]]'s information will be printed to the browser's debug console. 
 
 ## Dependencies
-- [[Handler-Render]] (on entity's parent) - This component listens for a render "handle-render" and "handle-render-load" message to setup and display the content.
+- [[Handler-render-createjs]] (on entity's parent) - This component listens for a render "handle-render" and "handle-render-load" message to setup and display the content.
 
 ## Messages
 
