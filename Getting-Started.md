@@ -2,7 +2,7 @@ If this is your first attempt at building a game using this game engine, there a
 
 ### Platypus Overview
 
-The Platypus game framework allows rapid development of 2D tile based games such as [platformers](http://en.wikipedia.org/wiki/Platform_game). Levels maps are edited using the free [Tiled Map Editor](http://www.mapeditor.org/) and the framework contains plenty of functionality to start authoring levels out of the box, such as prebuilt entities for the player, bad guys, portals, menus and much more. Once you have the engine downloaded and working, check out the [PUT LINK TO EXAMPLE GAMES HERE](#) to see what is available.
+The Platypus game framework allows rapid development of 2D tile based games such as [platformers](http://en.wikipedia.org/wiki/Platform_game). Levels maps are edited using the free [Tiled Map Editor](http://www.mapeditor.org/) and the framework contains plenty of functionality to start authoring levels out of the box, such as prebuilt entities for the player, bad guys, portals, menus and much more. Once you have the engine downloaded and working, check out the [examples](wiki/Examples) to see what is available.
 
 To get the included example game up and running:
 * Clone or download the Platypus source.
@@ -20,7 +20,7 @@ After you've edited the example level, you'll want to get started implementing m
 
 ### Example Game and Game Builds
 
-The Platypus framework comes with a very simple example game to start a project from. There are more robust examples of the engine functionality at [PUT LINK TO EXAMPLE GAMES HERE](#). The default example game can be viewed at /game/template.html (you must use a simple web server on your local computer such as WAMP, MAMP, etc) and can be built for debugging and deployment by following the instructions at [PUT LINK TO BUILD INSTRUCTIONS HERE](#). This game is entirely defined by the information included in the /game/ and /engine/ folders, so editing the example data is a quick and easy way to see how changing certain entities and components affect the game.
+The Platypus framework comes with a very simple example game to start a project from. There are more robust examples of the engine functionality at [the game examples page](wiki/Examples). The default example game can be viewed at /game/template.html (you must use a simple web server on your local computer such as WAMP, MAMP, etc) and can be built for debugging and deployment by following the instructions at [PUT LINK TO BUILD INSTRUCTIONS HERE](#). This game is entirely defined by the information included in the /game/ and /engine/ folders, so editing the example data is a quick and easy way to see how changing certain entities and components affect the game.
 
 ### Directory Structure
 
