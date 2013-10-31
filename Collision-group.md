@@ -24,7 +24,7 @@ This component checks for collisions between entities in its group which typical
 - **hit-by-[collision-types specified in collision entities' definitions]** - When an entity collides with an entity of a listed collision-type, this message is triggered on the entity.
   > @param message.entity ([[Entity]]) - The entity with which the collision occurred.
   > @param message.type (string) - The collision type of the other entity.
-  > @param message.shape ([[CollisionShape]]) - This is the shape of the other entity that caused the collision.
+  > @param message.shape ([[Collision-Shape]]) - This is the shape of the other entity that caused the collision.
   > @param message.x (number) - Returns -1, 0, or 1 indicating on which side of this entity the collision occurred: left, neither, or right respectively.
   > @param message.y (number) - Returns -1, 0, or 1 indicating on which side of this entity the collision occurred: top, neither, or bottom respectively.
 
