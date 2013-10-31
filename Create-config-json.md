@@ -27,7 +27,7 @@ The `global` section specifies settings that determine behavior for the [[Game]]
     }
 
 ##Builds
-This is an array of objects describing the different builds that will be compiled and their settings. For more detail about the `builds` section, check out [[Compile-The-Game]]. Here the most basic example to show proper syntax, but review the compilation guide for additional options. The build "id" field determines the `project/builds/` subfolder where the compiled game will be located. So the following will cause the compiled game to appear in the `project/builds/game` folder:
+This is an array of objects describing the different builds that will be compiled and their settings. For more detail about the `builds` section, check out [[Build-Instructions]]. Here the most basic example to show proper syntax, but review the compilation guide for additional options. The build "id" field determines the `project/builds/` subfolder where the compiled game will be located. So the following will cause the compiled game to appear in the `project/builds/game` folder:
 
     "builds": [{"id": "game"}]
 
