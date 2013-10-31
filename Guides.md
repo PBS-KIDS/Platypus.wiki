@@ -13,7 +13,7 @@ Easy
 * [[Handle-Input]]
 * [[All-About-Collision]]
 * [[Setting-Up-The-Camera]]
-* [[Compile-The-Game]]
+* [[Build-Instructions]]
 * [[Create-Config-JSON]]
 * [[Creating-Mobile-Audio-Tracks]]
 
