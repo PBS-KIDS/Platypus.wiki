@@ -6,7 +6,7 @@ This component causes the tile-map to collide with other entities. It must be pa
 
 ## Dependencies:
 - [[Collision-Group]] (on entity's parent) - This component handles the collision state of the map for the [[Collision-Group]] component on the parent entity.
-- [[CollisionShape]] object - This component uses collisionShape objects to expose individual tiles to the collision group.
+- [[Collision-Shape]] object - This component uses collisionShape objects to expose individual tiles to the collision group.
 
 ## Methods
 
@@ -40,7 +40,7 @@ This component causes the tile-map to collide with other entities. It must be pa
 
 - **getTiles** - Returns all the collision tiles within the provided axis-aligned bounding box.
   > @param aabb ([[Aabb]]) - The axis-aligned bounding box for which tiles should be returned.
-  > @return tiles (Array of objects) - Each returned object provides the shape [[collisionShape]] of the tile and the grid coordinates of the returned tile.
+  > @return tiles (Array of objects) - Each returned object provides the shape [[Collision-Shape]] of the tile and the grid coordinates of the returned tile.
 - **getAABB** - Returns the axis-aligned bounding box of the entire map.
   > @return aabb (object) - The returned object provides the top, left, width, and height of the collision map.
 - **isTile** - Confirms whether a particular map grid coordinate contains a tile.
