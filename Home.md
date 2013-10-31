@@ -3,6 +3,7 @@ This 2D platform engine facilitates rapid creation and deployment of new 2D plat
 * [Getting Started](wiki/getting-started)
 * [Guides](wiki/guides)
 * [Reference](wiki/reference)
+* [Examples](wiki/Examples)
 * [Showcase](wiki/showcase)
 
 ## Key Features
