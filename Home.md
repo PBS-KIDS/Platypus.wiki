@@ -3,6 +3,7 @@ This 2D platform engine facilitates rapid creation and deployment of new 2D plat
 * [Getting Started](wiki/getting-started)
 * [Guides](wiki/guides)
 * [Reference](wiki/reference)
+* [Showcase](wiki/showcase)
 
 ## Key Features
 * Deploy on any HTML5 platform (supported browsers listed below)
