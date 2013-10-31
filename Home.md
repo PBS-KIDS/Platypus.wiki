@@ -5,6 +5,7 @@ This 2D platform engine facilitates rapid creation and deployment of new 2D plat
 * [Reference](wiki/reference)
 
 ## Key Features
+* Deploy on any HTML5 platform (supported browsers listed below)
 * Multi-platform support
 * Automatic scaling
 * Touch and keyboard input
