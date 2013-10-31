@@ -34,7 +34,7 @@ This component causes the tile-map to collide with other entities. It must be pa
       // Optional. The height of tiles in world coordinates. Defaults to 10.
     }
 - [[Collision-Group]] (on entity's parent) - This component handles the collision state of the map for the [[Collision-Group]] component on the parent entity.
-- [[CollisionShape]] object - This component uses collisionShape objects to expose individual tiles to the collision group.
+- [[Collision-Shape]] object - This component uses collisionShape objects to expose individual tiles to the collision group.
 
 ## Methods
 
