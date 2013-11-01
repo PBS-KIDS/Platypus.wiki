@@ -73,7 +73,8 @@ These components listen for a `handle-render` event every tick.
 * [[camera-follow-me]]
 * [[change-scene]]
 * [[counter]]
-* [[destroy-me]]
+* [[destroy-on-animation]]
+* [[destroy-on-event]]
 * [[enable-ios-audio]]
 * [[entity-container]]
 
