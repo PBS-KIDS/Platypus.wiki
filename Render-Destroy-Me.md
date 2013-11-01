@@ -1,4 +1,4 @@
-# COMPONENT **destroy-on-animation**
+# COMPONENT **render-destroy-me**
 This component will destroy the entity once an animation has finished. This is useful for explosions or similar animations where the entity is no longer needed once the animation completes.
 
 ## Dependencies:
@@ -10,7 +10,7 @@ This component will destroy the entity once an animation has finished. This is u
 
 ## JSON Definition:
     {
-      "type": "destroy-on-animation",
+      "type": "render-destroy-me",
       
       "animationId": "bigExplosion"
       //This or animationIds Required. String identifying the animation that should destroy this entity on its completion.
