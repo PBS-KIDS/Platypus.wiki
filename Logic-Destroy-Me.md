@@ -1,22 +1,23 @@
-# COMPONENT **destroy-on-event**
-This component will cause the entity to remove itself from its parent upon receiving a given message.
+# COMPONENT **logic-destroy-me**
+This component allows an entity to be removed from the stage on certain events being triggered.
 
-## Dependencies:
-- [[entity-container]] (on entity's parent) - This component requires the entity to have `entity.parent` defined as the entity containing this entity. This is commonly provided by an [[entity-container]] on the parent entity.
+## Dependencies
+- [[handler-logic]] (on entity's parent) - This component listens for a logic tick message on which to enact its removal if necessary.
 
 ## Messages
 
 ### Listens for:
-- **destroy-me** - On receiving this message, the component removes this entity from the parent, which typically destroys the entity.
-- **[Message specified in definition]** - An alternative message can be specified in the JSON definition that will also cause the entity's removal.
+- **handle-logic** - On a `tick` logic message, the component checks whether it should be removed or not.
+  - @param message.deltaT - To measure delay before removal, the component keeps a running count of tick lengths.
+- **destroy-me, [equivalent message]** - This component will set itself up for removal on hearing this message.
 
-## JSON Definition:
+## JSON Definition
     {
-      "type": "destroy-on-event",
+      "type": "logic-destroy-me",
       
-      "message": "hit-by-wrench",
-      // Optional: If specified, this message will cause the entity to be removed in addition to a "destroy-me" message.
+      "delay": 3000,
+      // Optional. Time in milliseconds after the "destroy-me" message is heard before entity should be removed. Defaults to 0.
       
-      "delay": 250
-      // Optional: Time in milliseconds before entity should be destroyed. If not defined, it is instantaneous.
+      "message": "collected",
+      // Optional. Alternative message triggered on entity that should trigger "destroy-me" behavior.
     }
