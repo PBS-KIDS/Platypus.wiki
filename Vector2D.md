@@ -1,8 +1,9 @@
 # CLASS vector2D
 This class defines a two-dimensional vector object and a variety of methods for manipulating the vector.
 
-## Fields
-- **v** (number []) - A array of length two containing the x and y coordinates of the vector in that order.
+## Properties
+- **x** - The x component of the vector.
+- **y** - The y component of the vector.
 
 ## Methods
 - **constructor** - Creates an object from the vector2D class.
@@ -21,10 +22,6 @@ This class defines a two-dimensional vector object and a variety of methods for 
 - **setY** - Sets the y component of the vector.
   - @param y (number) - The y component.
   - @return vector2D - This.
-- **x** - Returns the x component of the vector.
-  - @return number - The x component of the vector.
-- **y** - Returns the y component of the vector.
-  - @return number - The y component of the vector.
 - **magnitude** - Returns the magnitude of the vector.
   - @return number - The magnitude of the vector.
 - **direction** - Returns the direction of the vector.
