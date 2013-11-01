@@ -77,6 +77,7 @@ These components listen for a `handle-render` event every tick or rely on compon
 * [[render-destroy-me]]
 * [[render-image]]
 * [[render-tiles]]
+* [[voice-over]]
 
 ## Loader Components
 * [[asset-loader]]
