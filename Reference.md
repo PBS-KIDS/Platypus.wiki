@@ -88,6 +88,10 @@ These components listen for a `handle-render` event every tick or rely on compon
 * [[broadcast-events]]
 * [[entity-linker]]
 
+## Map-based Movement
+* [[node-map]]
+* [[node-resident]]
+
 ## Other Components
 * [[camera]]
 * [[camera-follow-me]]
