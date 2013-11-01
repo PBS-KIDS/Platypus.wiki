@@ -35,16 +35,17 @@ These components listen for a `handle-controller` event every tick. Currently th
 ## Logic Components
 These components listen for a `handle-logic` event every tick. 
 
-* [[Logic-Button]]
-* [[Logic-Carrier]]
-* [[Logic-Directional-Movement]]
-* [[Logic-FPS-Counter]]
-* [[Logic-Gravity]]
-* [[Logic-Portable]]
-* [[Logic-Portal]]
-* [[Logic-Pushable]]
-* [[Logic-Teleporter]]
-* [[Logic-Timer]]
+* [[logic-angular-movement]]
+* [[logic-button]]
+* [[logic-carrier]]
+* [[logic-directional-movement]]
+* [[logic-fps-counter]]
+* [[logic-gravity]]
+* [[logic-portable]]
+* [[logic-portal]]
+* [[logic-pushable]]
+* [[logic-teleporter]]
+* [[logic-timer]]
 
 ## Collision Components
 * [[collision-basic]]
