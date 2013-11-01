@@ -68,13 +68,14 @@ These components listen for a `handle-render` event every tick.
 * [[xhr]]
 
 ## Other Components
-* [[Broadcast-Events]]
-* [[Camera]]
-* [[Change-Scene]]
-* [[Counter]]
-* [[Destroy-Me]]
-* [[Enable-Ios-Audio]]
-* [[Entity-Container]]
+* [[broadcast-events]]
+* [[camera]]
+* [[camera-follow-me]]
+* [[change-scene]]
+* [[counter]]
+* [[destroy-me]]
+* [[enable-ios-audio]]
+* [[entity-container]]
 
 # Misc
 * [[Browser]]
