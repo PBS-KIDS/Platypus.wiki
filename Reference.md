@@ -64,6 +64,7 @@ These components listen for a `handle-logic` event every tick.
 
 ## Collision Components
 * [[collision-basic]]
+* [[collision-filter]]
 * [[collision-group]]
 * [[collision-tiles]]
 * [[handler-collision]]
@@ -98,6 +99,7 @@ These components listen for a `handle-render` event every tick or rely on compon
 * [[camera]]
 * [[camera-follow-me]]
 * [[change-scene]]
+* [[component-switcher]]
 * [[counter]]
 * [[enable-ios-audio]]
 * [[entity-container]]
