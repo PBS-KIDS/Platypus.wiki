@@ -2,7 +2,7 @@
 This component loads a list of assets, wrapping PreloadJS functionality into a game engine component. Settings and files are pulled from the information provided in config.js, with the expectation that this component will exist on the initial loading screen.
 
 ## Dependencies
-- [[PreloadJS]] - Requires the PreloadJS library to load a list of assets.
+- [createjs.PreloadJS][link1] - Requires the PreloadJS library to load a list of assets.
 
 ## Messages
 
@@ -36,3 +36,5 @@ This component loads a list of assets, wrapping PreloadJS functionality into a g
       "useXHR": true
       // Whether to use XHR for asset downloading. The default is `true`.
     }
+
+[link1]: http://www.createjs.com/Docs/PreloadJS/module_PreloadJS.html
