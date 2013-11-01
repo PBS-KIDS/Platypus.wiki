@@ -32,7 +32,7 @@ Note: Set "manuallyLoad" to `true` in the `tiled-loader` component JSON definiti
         // If one section should be chosen from many sections, maps can be listed in an array.
       },
 
-      "levelTemplate": [["start", "forest"],["forest", "end"]]
+      "levelTemplate": [ ["start", "forest"], ["forest", "end"] ]
       // Required. This is a 2d array, laying out the map structure using the labels above to compose the larger map.
 
       "useUniques": true
