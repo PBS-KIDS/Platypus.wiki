@@ -6,6 +6,7 @@ The following are reference guides for various components, classes, and tools th
 * [[Entity]]
 * [[Game]]
 * [[Scene]]
+* [[Vector2D]]
 
 # Components
 ## Handlers
