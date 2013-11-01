@@ -47,19 +47,20 @@ These components listen for a `handle-logic` event every tick.
 * [[Logic-Timer]]
 
 ## Collision Components
-* [[Collision-Basic]]
-* [[Collision-Group]]
-* [[Collision-Tiles]]
+* [[collision-basic]]
+* [[collision-group]]
+* [[collision-tiles]]
+* [[handler-collision]]
 
 ## Render Components
 These components listen for a `handle-render` event every tick. 
 
-* [[Audio]]
-* [[Dom-Element]]
-* [[Render-Animation]]
-* [[Render-Debug]]
-* [[Render-Image]]
-* [[Render-Tiles]]
+* [[audio]]
+* [[dom-element]]
+* [[render-animation]]
+* [[render-debug]]
+* [[render-image]]
+* [[render-tiles]]
 
 ## Loader Components
 * [[asset-loader]]
