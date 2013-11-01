@@ -20,7 +20,8 @@ These components listen for the game engine `tick` event and trigger events corr
 ## AI Components
 These components listen for a `handle-ai` event every tick. 
 
-* [[Ai-Pacer]]
+* [[ai-chaser]]
+* [[ai-pacer]]
 
 ## Controller Components
 These components listen for a `handle-controller` event every tick. Currently there is a single strictly controller component. However, some render components can trigger messages on the entity, so they are listed here as well.
