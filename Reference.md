@@ -61,6 +61,12 @@ These components listen for a `handle-render` event every tick.
 * [[Render-Image]]
 * [[Render-Tiles]]
 
+## Loader Components
+* [[asset-loader]]
+* [[level-scrambler]]
+* [[tiled-loader]]
+* [[xhr]]
+
 ## Other Components
 * [[Broadcast-Events]]
 * [[Camera]]
@@ -69,7 +75,6 @@ These components listen for a `handle-render` event every tick.
 * [[Destroy-Me]]
 * [[Enable-Ios-Audio]]
 * [[Entity-Container]]
-* [[Tiled-Loader]]
 
 # Misc
 * [[Browser]]
