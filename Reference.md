@@ -67,8 +67,11 @@ These components listen for a `handle-render` event every tick.
 * [[tiled-loader]]
 * [[xhr]]
 
-## Other Components
+## Entity-to-entity Communication
 * [[broadcast-events]]
+* [[entity-linker]]
+
+## Other Components
 * [[camera]]
 * [[camera-follow-me]]
 * [[change-scene]]
