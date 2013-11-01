@@ -37,4 +37,4 @@ This component loads a list of assets, wrapping PreloadJS functionality into a g
       // Whether to use XHR for asset downloading. The default is `true`.
     }
 
-[link1]: http://www.createjs.com/Docs/PreloadJS/module_PreloadJS.html
+[link1]: http://www.createjs.com/Docs/PreloadJS/modules/PreloadJS.html
