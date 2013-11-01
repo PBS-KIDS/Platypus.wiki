@@ -38,6 +38,7 @@ These components listen for a `handle-logic` event every tick.
 * [[logic-angular-movement]]
 * [[logic-button]]
 * [[logic-carrier]]
+* [[logic-delay-message]]
 * [[logic-directional-movement]]
 * [[logic-fps-counter]]
 * [[logic-gravity]]
