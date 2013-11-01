@@ -1,8 +1,8 @@
-# COMPONENT **destroy-me**
+# COMPONENT **destroy-on-event**
 This component will cause the entity to remove itself from its parent upon receiving a given message.
 
 ## Dependencies:
-- [[Entity-Container]] (on entity's parent) - This component requires the entity to have `entity.parent` defined as the entity containing this entity. This is commonly provided by an [[Entity-Container]] on the parent entity.
+- [[entity-container]] (on entity's parent) - This component requires the entity to have `entity.parent` defined as the entity containing this entity. This is commonly provided by an [[entity-container]] on the parent entity.
 
 ## Messages
 
@@ -12,7 +12,7 @@ This component will cause the entity to remove itself from its parent upon recei
 
 ## JSON Definition:
     {
-      "type": "destroy-me",
+      "type": "destroy-on-event",
       
       "message": "hit-by-wrench",
       // Optional: If specified, this message will cause the entity to be removed in addition to a "destroy-me" message.
