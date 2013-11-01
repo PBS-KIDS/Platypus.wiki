@@ -99,6 +99,7 @@ These components listen for a `handle-render` event every tick or rely on compon
 * [[counter]]
 * [[enable-ios-audio]]
 * [[entity-container]]
+* [[random-events]]
 
 # Misc
 * [[Browser]]
