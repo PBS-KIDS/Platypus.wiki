@@ -3,7 +3,7 @@ This component causes the tile-map to collide with other entities. It must be pa
 
 ## Dependencies:
 - [[handler-collision]] (on entity's parent) - This component handles the collision state of the map for the [[handler-collision]] component on the parent entity.
-- [[CollisionShape]] object - This component uses collisionShape objects to expose individual tiles to the collision group.
+- [[Collision-Shape]] object - This component uses collisionShape objects to expose individual tiles to the collision group.
 
 ## Methods
 
