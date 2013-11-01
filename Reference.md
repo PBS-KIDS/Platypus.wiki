@@ -39,6 +39,7 @@ These components listen for a `handle-logic` event every tick.
 * [[logic-button]]
 * [[logic-carrier]]
 * [[logic-delay-message]]
+* [[logic-destroy-me]]
 * [[logic-directional-movement]]
 * [[logic-fps-counter]]
 * [[logic-gravity]]
@@ -55,12 +56,13 @@ These components listen for a `handle-logic` event every tick.
 * [[handler-collision]]
 
 ## Render Components
-These components listen for a `handle-render` event every tick. 
+These components listen for a `handle-render` event every tick or rely on components that do. 
 
 * [[audio]]
 * [[dom-element]]
 * [[render-animation]]
 * [[render-debug]]
+* [[render-destroy-me]]
 * [[render-image]]
 * [[render-tiles]]
 
