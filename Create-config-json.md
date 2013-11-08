@@ -1,4 +1,4 @@
-Config.json is the central configuration file in the engine. It can be found in `project/src/data` and contains global game settings, build settings, and a list of all the files that will be included in the game. Its structure takes the following form:
+Config.json is the central configuration file in the engine. It can be found in `project/game` and contains global game settings, build settings, and a list of all the files that will be included in the game. Its structure takes the following form:
     {
       "global": {},
       "builds": [],
@@ -85,7 +85,7 @@ The section lists the JavaScript files containing the classes used in the game.
 Example of class entry:
 	{
 		"id": "Game",            
-		"src": "../js/game.js"
+		"src": "../engine/game.js"
 	}
 
 ###**Components**
@@ -97,7 +97,7 @@ This section lists the entity component JavaScript files used by the game.
 Example of a component entry:
     {
     	"id": "enable-ios-audio",           
-    	"src": "../js/standard-components/enable-ios-audio.js"
+    	"src": "../engine/components/enable-ios-audio.js"
     }
 
 ###**Entities**
