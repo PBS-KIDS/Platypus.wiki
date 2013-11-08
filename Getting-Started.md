@@ -17,7 +17,7 @@ After you've edited the example level, you'll want to get started implementing m
 
 ### Example Game and Game Builds
 
-The Platypus framework comes with a very simple example game to start a project from. There are more robust examples of the engine functionality at [the game examples page](Examples). The default example game can be viewed at /game/template.html (you must use a simple web server on your local computer such as WAMP, MAMP, etc). Once you begin creating your own games, this page is a great place to test and debug your game prior to building. This game is entirely defined by the information included in the /game/ and /engine/ folders, so editing the example data is a quick and easy way to see how changing certain entities and components affect the game. Once you're ready to deploy, follow the [build instructions](Build-Instructions) to compress the game and assets.
+The Platypus framework comes with a very simple example game to start a project from. There are more robust examples of the engine functionality at [the game examples page](Examples). The default example game can be viewed at [/game/template.html](https://github.com/PBS-KIDS/Platypus/tree/master/game/template.html) (you must use a simple web server on your local computer such as WAMP, MAMP, etc). Once you begin creating your own games, this page is a great place to test and debug your game prior to building. This game is entirely defined by the information included in the /game/ and /engine/ folders, so editing the example data is a quick and easy way to see how changing certain entities and components affect the game. Once you're ready to deploy, follow the [build instructions](Build-Instructions) to compress the game and assets.
 
 ### Directory Structure
 
