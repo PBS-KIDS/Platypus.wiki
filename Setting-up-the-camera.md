@@ -62,4 +62,4 @@ The `camera` component listens for a `follow` message on the scene layer to set 
 
 Thus, when the `tiled-loader` component finds a `hero` entity spawn point on the map, it also knows to trigger a 'follow' event so the camera will follow the `hero` entity using the 'bounding' mode once the game begins.
 
-Also of some note in the above example is the 'alwaysOn' property: this setting informs the [[Handler-Logic]] and [[Collision-group]] components that this entity's logic and collision components should run even if the entity is outside the collision area. This is covered a bit more thoroughly in [[All-About-Collision]].
+Also of some note in the above example is the 'alwaysOn' property: this setting informs the [[handler-logic]] and [[handler-collision]] components that this entity's logic and collision components should run even if the entity is outside the collision area. This is covered a bit more thoroughly in [[All-About-Collision]].
