@@ -15,6 +15,6 @@ Here's an example from the config.json file:
 Once we've added it to the config file you can start editing the JavaScript file. 
 
 Here's a short list of the things you'll want to do to get started:
-1. Change the name of the component to match the id you gave it in the config file.
-1. For each message you want the component to listen for and handle from outside the component, add it to the list of messages.
-1. Make sure to handle closing down the component in a `destroy` method.
+* Change the name of the component to match the id you gave it in the config file.
+* For each message you want the component to listen for and handle from outside the component, add it to the list of messages.
+* Make sure to handle closing down the component in a `destroy` method.
