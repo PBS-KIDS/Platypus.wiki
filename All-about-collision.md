@@ -1,18 +1,19 @@
 #Getting Started
 There are three key components that work together to cause collisions in a game:
 
-* [[Collision-Group]] typically resides at the topmost entity layer and manages detecting collisions for a group of entities containing a `collision-basic` or `collision-tiles` component.
-* [[Collision-Basic]] is the key component to add to colliding entities and will re-position the entity during solid collisions and trigger events on the entity when a collision takes place.
-* [[Collision-Tiles]] handles a grid of tiles representing the level map. There is typically only a single entity in a collision group that has this component.
+* [[handler-collision]] typically resides at the topmost entity layer and manages detecting collisions for all entities containing any of the following components.
+* [[collision-group]] is connected to an entity and specifies that this entity has children who are also collidable entities.
+* [[collision-basic]] is the key component to add to colliding entities and will re-position the entity during solid collisions and trigger events on the entity when a collision takes place.
+* [[collision-tiles]] handles a grid of tiles representing the level map. There is typically only a single entity in a collision group that has this component.
 
-To get everything set up, start by adding a `collision-group` component to the topmost entity layer. The `collision-group` component listens for messages from [[Handler-Logic]], so make sure that this component is added as well. With this in mind, the topmost entity may take the following form:
+To get everything set up, start by adding a `handler-collision` component to the topmost entity layer. The `handler-collision` component listens for messages from [[handler-logic]], so make sure that this component is added as well. With this in mind, the topmost entity may take the following form:
 
     {
         "id": "action-layer",
         "components": [
             {"type": "handler-controller"},
             {"type": "handler-logic"},
-            {"type": "collision-group"},
+            {"type": "handler-collision"},
             {"type": "handler-render-createjs"},
             {"type": "entity-container", 
                 "entities": [{"type": "hero"}, {"type": "block"}, {"type": "exit-door"}]
@@ -23,7 +24,7 @@ To get everything set up, start by adding a `collision-group` component to the t
 Note that in addition to the components described above, the topmost layer also includes a [[Handler-Controller]] so the "hero" can respond to input, [[Handler-Render-Createjs]] to render the entities, and an [[Entity-Container]] with a few entities that will soon become collidable.
 
 #Colliding Entities
-Now that the primary `collision-group` is prepared, we can attach a collision component to our entities. Adding a `collision-basic` component to our hero may look something like this:
+Now that the `handler-collision` component is prepared, we can attach a collision component to our entities. Adding a `collision-basic` component to our hero may look something like this:
 
     {
       "id": "hero",
@@ -95,7 +96,7 @@ Also of note in this example is the "immobile" property being set to true. Setti
 The above covers all entity-on-entity collisions, but another key solid collision is the map itself. Fortunately most of this is handled by the [[Tiled-Loader]] component when maps are created in Tiled. For an overview of creating Tiled maps, including collision layers (that become entities with a [[Collision-Tiles]] component), check out the [[Use-Tiled]] guide.
 
 #Efficient Collision Processing
-In order to keep collision processing quick, the [[Collision-Group]] only runs tests on the visible view port as determined by a [[Camera]] component (see [[Setting-Up-The-Camera]]). If an entity should run collision tests even when outside the viewable area of the world, the entity should have an "alwaysOn" property set to `true` as shown below:
+In order to keep collision processing quick, the [[handler-collision]] only runs tests on the visible view port as determined by a [[camera]] component (see [[Setting-Up-The-Camera]]). If an entity should run collision tests even when outside the viewable area of the world, the entity should have an "alwaysOn" property set to `true` as shown below:
 
     {
       "id": "hero",
@@ -114,7 +115,7 @@ In order to keep collision processing quick, the [[Collision-Group]] only runs t
       }
     }
 
-This camera view port optimization is enabled by default, but another setting that will speed up collision is not: the [[Basic-Collision]] `immobile` property. For example, using our example above with the `block` entities, let's say that they're now immobile. To set this up, their definition will look something like this:
+This camera view port optimization is enabled by default, but another setting that will speed up collision is not: the [[collision-basic]] `immobile` property. For example, using our example above with the `block` entities, let's say that they're now immobile. To set this up, their definition will look something like this:
 
     {
       "id": "block",
