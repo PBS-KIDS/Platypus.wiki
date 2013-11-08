@@ -1,7 +1,7 @@
 We've included a several components to make it easier to get started drawing sprites for entities. Here we'll go over how to set up your art and your components to get your sprites on the screen. For more details on how [CreateJS][link1] handles rendering check out the documentation and examples at the [EaselJS][link1] website.
 
 #Formatting Your Art
-For animation, [EaselJS][link1] expects game art to be in spritesheets. This means that your art should be arranged in a grid of same-sized cells with each cell containing a portion you want to render. A single entity can use more than one tilesheet, but the cells should be the same size on all sprite sheets.
+For animation, [EaselJS][link1] expects game art to be in spritesheets. This means that your art should be arranged in a grid of same-sized cells with each cell containing a portion you want to render. A single entity can use more than one tilesheet, but if cells are not the same size on all sprite sheets, each frame will need to be defined in JSON independently.
 
 For non-animating entities, the art can be an image in its own file but it's also possible for multiple entities to share the same image file with each displaying a different portion of the image.
 
