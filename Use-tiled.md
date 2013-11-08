@@ -1,7 +1,7 @@
 #Getting Started
 There are three key parts to start using the Tiled Map Editor to create maps for your game.
 
-1. [Download the Tiled Map Editor][link1] (The engine was tested using version 0.8.1)
+1. [Download the Tiled Map Editor](http://www.mapeditor.org/‎) (The engine was tested using version 0.8.1)
 2. Implement the [[Tiled-Loader]] component in the topmost entity layer of your game.
 3. Start creating maps!
 
