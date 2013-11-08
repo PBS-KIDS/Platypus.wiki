@@ -1,4 +1,4 @@
-The Platypus engine has several build scripts for testing and deploying games, described below.
+During development, test the game by running the uncompiled version at game/template.html. Once you're ready for building and deploying, the Platypus engine has several build scripts for debugging and deploying games, described below.
 
 ### Build Process
 
