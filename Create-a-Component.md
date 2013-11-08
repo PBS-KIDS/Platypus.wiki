@@ -15,7 +15,6 @@ Here's an example from the config.json file:
 Once we've added it to the config file you can start editing the JavaScript file. 
 
 Here's a short list of the things you'll want to do to get started:
-* Change the name of the component to match the id you gave it in the config file.
-* Each time you add a function that requires a message from outside the component, add that message id to the array in the addListeners() function call in the constructor. This will make sure you receive those messages
-* Make sure to remove any references to objects in the destroy function.
-* The **addListeners**, **removeListeners**, and **addListener** functions are common to all components and should not need any editing unless you're making significant changes to the core engine.
+1. Change the name of the component to match the id you gave it in the config file.
+2. For each message you want the component to listen for and handle from outside the component, add it to the list of messages.
+3. Make sure to handle closing down the component in a `destroy` method.
