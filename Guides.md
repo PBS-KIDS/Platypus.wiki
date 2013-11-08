@@ -4,7 +4,7 @@ All Guides
 
 ###Easy
 
-* [Getting Started](Getting-Started) All new engine users should start here.
+* [Getting Started](Getting-Started) New to Platypus? Start here!
 * [[Game-Structure]]
 * [[Create-A-Scene]]
 * [[Create-A-Layer]]
