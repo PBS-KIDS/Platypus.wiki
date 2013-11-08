@@ -19,7 +19,7 @@ Examples of entity definitions can be found in [/game/entities/](https://github.
 ### Components
 Components make up the functionality of an entity. Components of an entity each handle discrete portions of functionality that make up the entity. Components communicate with each other by sending messages to the entity, which redistributes them.
 
-Examples of components include Camera, Change-Scene, Logic-Gravity, and Render-Image. See the full listing of components in the [Reference](reference).
+Examples of components include [[camera]], [[change-scene]], [[logic-gravity]], and [[render-image]]. See the full listing of components in the [Reference](reference).
 
 ### Layer
 Layers are a category of entities that have a common component structure and are designed to contain other entities. Layers are contained in the Scene and act as the third layer in the hierarchy of the game. Layers contain an entity-container component to hold the entities added to the layer and one or more handler components that ‘handle’ processes such as rendering, collision, etc. The layer entity receives the tick from the scene and passes it to all of its components. Note that the components receive the tick in the order they are listed in the layer’s JSON definition. This is important because you may want certain processes (e.g. logic) to happen before others (e.g. rendering).
@@ -31,6 +31,6 @@ Examples of layer definitions include can be found in embedded in scene definiti
 ### Handler
 Handlers are components that regulate the functionality of an entity (e.g. making sure all the logic components are updated). When an entity is added to a layer, handlers receive notice of the new entity and check to see if it accepts certain messages that the handler controls. If so, the handler keeps a reference of the entity to communicate with it later. The order of the handlers in the layer entity definition determine the order in which they receive ticks.
 
-An example of a handler is the [Handler-Render](handler-render). The handler-render component looks for entities that accept the ‘handle-render’ and ‘handle-render-load’ messages. If an entity does, this handler keeps an internal reference to the entity. Then, each time the handler-render component receives a tick from the layer, it sends a ‘handle-render’ message to the entities for which it has a reference.
+An example of a handler is [[handler-render-createjs]]. The handler-render component looks for entities that accept the ‘handle-render’ and ‘handle-render-load’ messages. If an entity does, this handler keeps an internal reference to the entity. Then, each time the handler-render component receives a tick from the layer, it sends a ‘handle-render’ message to the entities for which it has a reference.
 
-Other examples of handlers include the Handler-Logic and Handler-Controller components.
+Other examples of handlers include the [[handler-logic]] and [[handler-controller]] components.
