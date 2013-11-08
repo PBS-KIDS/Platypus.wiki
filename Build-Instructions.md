@@ -33,6 +33,7 @@ Just like setting up a game using the `config.json` file as described in [[Creat
         "cssCompression": true,
         "jsCompression": true,
         "manifest": true,
+        "index": false,
         "pngCompression": 256,
         "debug": true,
         "paths": {
@@ -48,6 +49,7 @@ Noting the example above, the options can be set as follows:
 * **cssCompression** (boolean) - Optional. Determines whether to run CSS compression on this build using the YUI Compressor to minify the code. The default is `false`.
 * **jsCompression** (boolean) - Optional. Determines whether to run JavaScript compression on this build using the YUI Compressor to minify the code. The default is `false`.
 * **manifest** (boolean) - Optional. Determines whether this build should use Application Cache. The default is `false`.
+* **index** (boolean) - Optional. Determines whether this build should be the index of the folder within which it is contained. The default is `true`.
 * **pngCompression** (number) - Optional. Determines whether to compress PNG images: 0 is No, Any number greater than 0 compresses the image to that number of colors per image. The default is 0.
 * **debug** (boolean) - Optional. Determines whether game should use components that are considered debug components such as [[Render-Debug]] or [[Logic-FPS-Counter]]. The default is `false` but should be set to true for debugging.
 * **paths** (object) - Optional. This is an object containing settings for **default** and **assets** paths. The default path if set causes all files to use the absolute path it specifies. Otherwise, files default to relative path names. The list of assets can have an alternative absolute path (for example, when using a CDN). If not defined, assets use the default path.
@@ -55,7 +57,7 @@ Noting the example above, the options can be set as follows:
 #Breaking the Warranty Tape
 If you want to customize key functionality that is not exposed by the provided settings, or even add an additional feature to the compilation scripts, the following may prove helpful. All the compilation scripts are written in JavaScript and are located in the `project/tools/js` folder. There are three files that perform the compilation magic:
 
-* *compile-json.js* - This script takes all the JSON scripts in `project/src/data` and compiles them into a single configuration JSON file used by the following two scripts.
+* *compile-json.js* - This script takes all the JSON scripts in `project/game` and compiles them into a single configuration JSON file used by the following two scripts.
 * *compile-assets.js* - This script uses the above configuration file to find, compress, and copy images and audio from the `src` folder to the `builds` folder.
 * *compile-scripts* - This script uses the above configuration file to find, combine, and compress the JavaScript source code as well as the configuration file into a single JavaScript file. It also combines and compresses all local CSS files into a single CSS file as well.
 
