@@ -1,4 +1,4 @@
-This is a list of all the components that are included with Platypus and available for you to add to the entities in your game. If none of these suit your needs, design your own using [game/components/ec-template.js](game/components/ec-template.js). If your new component is re-usable and you want to share it with others, add it to [engine/components/](engine/components/) and make a pull request!
+This is a list of all the components that are included with Platypus and available for you to add to the entities in your game. If none of these suit your needs, design your own using [game/components/ec-template.js](https://github.com/PBS-KIDS/Platypus/tree/master/game/components/ec-template.js). If your new component is re-usable and you want to share it with others, add it to [engine/components/](https://github.com/PBS-KIDS/Platypus/tree/master/engine/components/) and make a pull request!
 
 ## Handlers
 These components listen for the game engine `tick` event and trigger events corresponding to their role.
