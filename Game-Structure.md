@@ -19,7 +19,7 @@ Examples of entity definitions can be found in [/game/entities/](https://github.
 ### Components
 Components make up the functionality of an entity. Components of an entity each handle discrete portions of functionality that make up the entity. Components communicate with each other by sending messages to the entity, which redistributes them.
 
-Examples of components include [[camera]], [[change-scene]], [[logic-gravity]], and [[render-image]]. See the full listing of components in the [Reference](reference).
+Examples of components include [[camera]], [[change-scene]], [[logic-gravity]], and [[render-image]]. See the full listing of components in the [[Components Reference]].
 
 ### Layer
 Layers are a category of entities that have a common component structure and are designed to contain other entities. Layers are contained in the Scene and act as the third layer in the hierarchy of the game. Layers contain an entity-container component to hold the entities added to the layer and one or more handler components that ‘handle’ processes such as rendering, collision, etc. The layer entity receives the tick from the scene and passes it to all of its components. Note that the components receive the tick in the order they are listed in the layer’s JSON definition. This is important because you may want certain processes (e.g. logic) to happen before others (e.g. rendering).
