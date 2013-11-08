@@ -1,6 +1,6 @@
 Scenes are objects loaded by the [[Game]] when the game starts. They are the discrete logical phases of the game (e.g. main menu, level 1, level 2). Only one scene is loaded at a time. 
 
-To construct a scene, create a JSON file. Then add the scene to the 'scenes' section of the `src/data/config.json` file. Here we give it an id by which we will refer to this scene in the rest of the game.
+To construct a scene, create a JSON file. Then add the scene to the 'scenes' section of the `game/config.json` file. Here we give it an id by which we will refer to this scene in the rest of the game.
 
 An example from the config.json file:
 
