@@ -25,8 +25,8 @@ Including the `camera` component in a [[Scene]] layer will look something like t
             {"type": "handler-logic"},
             {"type": "collision-group"},
             {
-               "type": "camera",
-               "width": 3200
+                "type": "camera",
+                "width": 3200
             },
             {"type": "handler-render-createjs"},
             {"type": "tiled-loader"}
