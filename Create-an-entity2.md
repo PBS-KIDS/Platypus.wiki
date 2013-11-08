@@ -16,7 +16,7 @@ Once we have this in place we can start editing the entity JSON file. Here we ad
 			 	"shape": {
 					"offset": [0,-140],
 					"type": "rectangle",
-				   	"points": [[-100,-140],[100,140]]
+				   	"points": [ [-100,-140], [100,140] ]
 				},
 				"collisionType": "pickaxe"
 			},{
@@ -27,4 +27,4 @@ Once we have this in place we can start editing the entity JSON file. Here we ad
 		]
 	}
 
-The **types** are the ids of the components from the `src/data/config.json` file. The other fields are passed in as the **definition** into the constructor of the components.
+The **types** are the ids of the components from the `game/config.json` file. The other fields are passed in as the **definition** into the constructor of the components.
