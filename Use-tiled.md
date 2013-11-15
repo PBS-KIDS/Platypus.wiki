@@ -140,4 +140,11 @@ One important thing to note if you're using a scaled tileset is that the order o
 We've covered how to add them to the tilemap and how to make an entity tileset above but there are a few details you'll need to know when adding entities to a map.
 
 ##Setting Properties
-In some cases you may want to set properties on a specific entity in the map to define it's behavior. To set a property on an entity, right-click on the object in the tilemap and select 'Object Properties'. You will be presented with a window where you can enter property names and values. The names of the properties will be determined by what they're called in code, the value can be a string, number, or bo
+In some cases you may want to set properties on a specific entity in the map to define it's behavior. To set a property on an entity, right-click on the object in the tilemap and select 'Object Properties'. You will be presented with a window where you can enter property names and values. The names of the properties will be determined by what they're called in code, the value can be a string, number, or boolean value. If you want to add additional types you will need to edit [[Tile-Loader]].
+
+<img src="http://gopherwoodstudios.com/2DGE/TiledGuideImages/img0.png" width="250" />
+
+##Where Properties Go
+Tiled entity properties are added to the entity by the [[Tiled-Loader]]. To access them from a component you would use:
+    this.owner.propertyName
+Properties added in Tiled will overwrite properties of the same name added in the entity json definition in the 'properties' section. This allows you to have default properties for the entity set in the json file and per instance properties that come from Tiled.
