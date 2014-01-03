@@ -1,5 +1,5 @@
-# COMPONENT **level-scrambler**
-This component works in tandem with [[tiled-loader]] by taking several Tiled maps and combining them before `tiled-loader` processes them.
+# COMPONENT **level-builder**
+This component works in tandem with [[tiled-loader]] by taking several Tiled maps and combining them before `tiled-loader` processes them. Tiled maps must use the same tilesets for this to function correctly.
 
 Note: Set "manuallyLoad" to `true` in the `tiled-loader` component JSON definition so that it will wait for this component's "load-level" call.
 
@@ -9,7 +9,7 @@ Note: Set "manuallyLoad" to `true` in the `tiled-loader` component JSON definiti
 ## Messages
 
 ### Listens for:
-- **scene-loaded** - On receiving this message, `level-scrambler` uses its JSON definition to create a combined map.
+- **scene-loaded** - On receiving this message, `level-builder` uses its JSON definition to create a combined map.
   - @param message (object) - Optional. Data passed into this scene from the last scene.
 
 ### Local Broadcasts:
@@ -19,10 +19,10 @@ Note: Set "manuallyLoad" to `true` in the `tiled-loader` component JSON definiti
 
 ## JSON Definition
     {
-      "type": "level-scrambler"
+      "type": "level-builder"
       
       "levelPieces": {
-      // Required. This is a list of key/value pairs listing the pieces the level template (below) will use to compose a larger map.
+      // Optional. This is a list of key/value pairs listing the pieces the level template (below) will use to compose a larger map. If not specified, labels map directly to level names.
         
         "start"  : "start-map",
         "end" 	 : "end-map",

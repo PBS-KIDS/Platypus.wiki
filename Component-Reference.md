@@ -74,7 +74,7 @@ These components listen for a `handle-render` event every tick or rely on compon
 
 ## Loader Components
 * [[asset-loader]]
-* [[level-scrambler]]
+* [[level-builder]]
 * [[tiled-loader]]
 * [[xhr]]
 

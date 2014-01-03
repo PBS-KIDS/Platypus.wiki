@@ -26,7 +26,7 @@ This component is attached to a top-level entity (loaded by the [[Scene]]) and, 
       "type": "tiled-loader",
       
       "level": "level-4",
-      // Required. Specifies the JSON level to load. This may also be an array of strings to load level sections in sequence (horizontally). Be aware that the Tiled maps must use the same tilesets and have the same height for this to function correctly.
+      // Required. Specifies the JSON level to load.
       
       "unitsPerPixel": 10,
       // Optional. Sets how many world units in width and height correspond to a single pixel in the Tiled map. Default is 1: One pixel is one world unit.
