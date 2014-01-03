@@ -5,8 +5,8 @@ This component allows the entity to initiate a change from the current scene to 
 
 ### Listens for:
 - **new-scene** - On receiving this message, a new scene is loaded according to provided parameters or previously determined component settings.
-  > @param message.scene (string) - This is a label corresponding with a predefined scene.
-  > @param message.transition (string) - This can be "instant" or "fade-to-black". Defaults to an instant transition.
+  - @param message.scene (string) - This is a label corresponding with a predefined scene.
+  - @param message.transition (string) - This can be "instant" or "fade-to-black". Defaults to an instant transition.
 
 ## JSON Definition:
     {
