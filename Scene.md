@@ -12,6 +12,12 @@ This class is instantiated by [[Game]] and contains one or more entities as laye
   - @param definition (object) - Base definition for the scene, including one or more layers with both properties, filters, and components as shown below under "JSON definition".
   - @param rootElement (DOM element) - DOM element where scene displays layers.
   - @return scene - returns the new scene composed of the provided layers.
+- **getEntitiesByType** - This method will return all game entities that match the provided type.
+  - @param type (string) - Required. The entity type to find.
+  - @return entities (Array of [[Entity]] objects) - Returns the entities that match the specified entity type.
+- **getEntityById** - This method will return the first entity it finds with a matching id.
+  - @param id (string) - Required. The entity id to find.
+  - @return entity ([[Entity]] object) - Returns the entity that matches the specified entity id.
 - **trigger** - This method is used by external objects to trigger messages on the layers as well as internal entities broadcasting messages across the scope of the scene.
   - @param messageId (string) - This is the message to process.
   - @param value (variant) - This is a message object or other value to pass along to component functions.

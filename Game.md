@@ -6,7 +6,7 @@ This class is used to create the `platformer.game` object. The `game` object han
   - @param definition (object) - Collection of settings from config.json.
   - @param onFinishedLoading (function) - An optional function to run once the game has begun.
 - **tick** - Called by the CreateJS ticker. This calls tick on the scene.
-  - @param deltaT (number) - The time passed since the last tick.
+  - @param delta (number) - The time passed since the last tick.
 - **loadScene** - Loads a scene. If there's a transition, performs the transition.
   - @param sceneId (string) - The scene to load.
   - @param transition (string) - What type of transition to make. Currently there are: 'fade-to-black' and 'instant'
@@ -18,6 +18,12 @@ This class is used to create the `platformer.game` object. The `game` object han
   - @param event (DOM events) - The event to listen for.
   - @param callback (function) - The function to call when the event occurs.
 - **destroy** - Destroys the object so that it's ready to garbage collect.
+- **getEntitiesByType** - This method will return all game entities that match the provided type. For console debugging, you can also reference this function directly.
+  - @param type (string) - Required. The entity type to find.
+  - @return entities (Array of [[Entity]] objects) - Returns the entities that match the specified entity type.
+- **getEntityById** - This method will return the first entity it finds with a matching id. For console debugging, you can also reference this function directly.
+  - @param id (string) - Required. The entity id to find.
+  - @return entity ([[Entity]] object) - Returns the entity that matches the specified entity id.
 
 ## Helper Function
 - **bindEvent** - Returns a function which takes in an event and calls the callback function passing it the eventId and the event.
