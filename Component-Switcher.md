@@ -12,7 +12,7 @@ This component listens for messages and, according to its preset settings, will 
 
 ## JSON Definition
     {
-      "type": "component-switcher"
+      "type": "component-switcher",
       
       "componentMap":{
       // This is the list of messages to listen for (as the keys) with the settings as two arrays of components to add and components to remove.
