@@ -111,8 +111,11 @@ This component is attached to entities that will appear in the game world. It re
       "flip": false,
       //Optional - Whether this object can be flipped over Y. To flip it over Y set the orientation value in the logical state to be great than 180.
       
-      "hidden": false
+      "hidden": false,
       //Optional - Whether this object is visible or not. To change the hidden value dynamically add a 'hidden' property to the logical state object and set it to true or false.
+      
+      "cache": false
+      //Optional - Whether this image should be cached into an entity with a `render-tiles` component (like "render-layer"). The `render-tiles` component must have its "entityCache" property set to `true`. Warning! This is a one-direction setting and will remove this component from the entity once the image has been cached.
     }
     
 [link1]: http://www.createjs.com/Docs/EaselJS/module_EaselJS.html

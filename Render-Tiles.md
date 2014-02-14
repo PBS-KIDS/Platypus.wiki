@@ -15,24 +15,36 @@ This component handles rendering tile map backgrounds. When rendering the backgr
   - @param camera (object) - Required. Provides information about the camera.
 - **handle-render-load** - This event is triggered before `handle-render` and provides the CreateJS stage that this component will require to display. In this case it compiles the array of tiles that make up the map and adds the tilesToRender displayObject to the stage.
   - @param message.stage ([createjs.Stage][link2]) - Required. Provides the render component with the CreateJS drawing [Stage][link2].
+- **peer-entity-added** - If this component should cache entities, it checks peers for a "renderCache" display object and adds the display object to its list of objects to render on top of the tile set.
+  - @param entity ([[Entity]]) - This is the peer entity to be checked for a renderCache.
 
 ## JSON Definition
     {
-      "type": "render-animation",
+      "type": "render-tiles",
+      
       "spritesheet": 
       //Required - The spritesheet for all the tile images.
+      
       "imageMap" : [],
       //Required - This is a two dimensional array of the spritesheet indexes that describe the map that you're rendering.
+	  
 	  "scaleX" : 1,
 	  //Optional - The x-scale the tilemap is being displayed at. Defaults to 1.
+	  
 	  "scaleY"  : 1,
 	  //Optional - The y-scale the tilemap is being displayed at. Defaults to 1.
+	  
 	  "tileWidth"  : 32,
 	  //Optional - The the width in pixels of a tile. Defaults to 10.
+	  
 	  "tileHeight"  : 32,
 	  //Optional - The the height in pixels of a tile. Defaults to 10.
-	  "buffer"  : 32
+	  
+	  "buffer"  : 32,
 	  //Optional - The amount of space in pixels around the edge of the camera that we include in the buffered image. Is multiplied by the scaleX to get the actual buffersize. Defaults to the tileWidth.
+	  
+	  "entityCache": false
+	  //Optional - Whether to cache entities on this layer if the entity's render component requests caching. Defaults to `false`.
     }
     
 [link1]: http://www.createjs.com/Docs/EaselJS/module_EaselJS.html
