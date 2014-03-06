@@ -8,7 +8,7 @@ This component allows certain messages to trigger new messages at a later time. 
 
 ### Listens for:
 - **handle-logic** - On a `tick` logic message, the component checks the running counts on its delayed messages to determine whether to trigger any.
-  - @param message.deltaT - To determine whether to trigger messages, the component keeps a running count of tick lengths.
+  - @param message.delta - To determine whether to trigger messages, the component keeps a running count of tick lengths.
 - **[input messages]** - This component listens for messages as determined by the JSON settings.
 
 ### Local Broadcasts:
@@ -35,7 +35,10 @@ This component allows certain messages to trigger new messages at a later time. 
           
           "singleInstance": true,
           // This determines whether more "saw-clown" events triggered during the delayed response period should be treated as new messages to be triggered or whether the initial instance prevents additional instances from occurring.
-
+          
+          "repeat": true,
+          // This sets whether the event should continue to trigger every "delay" amount of time until "cancelEvent" is called. Defaults to `false`.
+          
           "cancelEvent": "dropped-popcorn"
           // If set, on receiving this event, the component will not trigger the "laugh" event after all if it's currently planning to.
         },

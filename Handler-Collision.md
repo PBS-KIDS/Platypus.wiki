@@ -24,6 +24,16 @@ This component checks for collisions between entities which typically have eithe
   - @param message.x (number) - Returns -1, 0, or 1 indicating on which side of this entity the collision occurred: left, neither, or right respectively.
   - @param message.y (number) - Returns -1, 0, or 1 indicating on which side of this entity the collision occurred: top, neither, or bottom respectively.
 
+## Methods
+- **getWorldEntities** - This method returns an object containing world entities grouped by collision type.
+  - @return entities (object) - a list of key/value pairs where the keys are collision types and the values are arrays of entities of that type.
+- **getWorldTerrain** - This method returns an entity representing the collision map of the world.
+  - @return entity ([[Entity]]) - An entity describing the collision map of the world.
+- **getEntityCollisions** - This method returns a list of collision objects describing soft collisions between an entity and a list of other entities.
+  - @param entity ([[Entity]]) - Required: The entity to test against the world.
+  - @param entities (Array of [[Entity]]) - Optional: The list of entities to check against. By default this is all the entities in the world.
+  - @return collisions (Array of Objects) - This is a list of collision objects describing the soft collisions.
+
 ## JSON Definition:
     {
       "type": "handler-collision"
