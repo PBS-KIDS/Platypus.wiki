@@ -8,6 +8,7 @@ Check out the [[Component Reference]] for a list of all the components included 
 * [[Collision-Shape]]
 * [[Entity]]
 * [[Game]]
+* [[Messenger]]
 * [[Scene]]
 * [[Vector2D]]
 
