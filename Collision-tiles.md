@@ -27,6 +27,6 @@ This component causes the tile-map to collide with other entities. It must be pa
       "tileWidth": 240,
       // Optional. The width of tiles in world coordinates. Defaults to 10.
       
-      "tileHeight": 240,
+      "tileHeight": 240
       // Optional. The height of tiles in world coordinates. Defaults to 10.
     }

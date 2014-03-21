@@ -24,6 +24,6 @@ This component allows this entity to be carried by other entities with which it 
     {
       "type": "logic-portable",
 
-      "portableDirections": {down: true}
+      "portableDirections": {"down": true}
       // This is an object specifying the directions that this portable entity can be carried on. Default is {down:true}, but "up", "down", "left", and/or "right" can be specified as object properties set to `true`.
     }

@@ -38,7 +38,7 @@ This component listens for specified local entity messages and re-broadcasts the
         
         "local-message-2": ["multiple", "messages", "to-trigger"]
         // On receiving "local-message-2", triggers each message in the array in sequence at the game level.
-      }
+      },
       
       "parentEvents": {
       // Optional: Maps local messages to trigger messages on the entity's parent. At least one of the following mappings should be included.
@@ -48,7 +48,7 @@ This component listens for specified local entity messages and re-broadcasts the
         
         "local-message-4": ["multiple", "messages", "to-trigger"]
         // On receiving "local-message-4", triggers each message in the array in sequence on the entity's parent.
-      }
+      },
       
       "renameEvents": {
       // Optional: Maps local messages to trigger alternative messages on the entity itself. This can be useful as a basic fill-in for a logic component to translate an outgoing message from one component into an incoming message for another. At least one of the following mappings should be included.

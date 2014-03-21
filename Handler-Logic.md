@@ -2,7 +2,7 @@
 A component that handles updating logic components. Each tick it calls all the entities that accept 'handle-logic' messages.
 
 ## Dependencies
-- **Needs a 'tick' or 'logic' call** - This component doesn't need a specific component, but it does require a 'tick' or 'logic' call to function. It's usually used as a component of an action-layer.
+- **Needs a 'tick' call** - This component doesn't need a specific component, but it does require a 'tick' call to function. It's usually used as a component of an "action-layer".
 
 ## Messages
 
@@ -10,7 +10,7 @@ A component that handles updating logic components. Each tick it calls all the e
 - **child-entity-added** - Called when a new entity has been added and should be considered for addition to the handler. If the entity has a 'handle-logic' message id it's added to the list of entities. 
   - @param entity (Object) - The entity that is being considered for addition to the handler.
 - **tick** - Sends a 'handle-logic' message to all the entities the component is handling. If an entity does not handle the message, it's removed it from the entity list.
-  - @param resp (object) - An object containing deltaT which is the time passed since the last tick. 
+  - @param resp (object) - An object containing delta which is the time passed since the last tick. 
 - **pause-logic** - `handle-logic` messages cease to be triggered on each tick
   - @param resp.time (number) - If set, this will pause the logic for this number of milliseconds. If not set, logic is paused until an `unpause-logic` message is triggered. 
 - **unpause-logic** - `handle-logic` messages begin firing each tick.
@@ -22,7 +22,11 @@ A component that handles updating logic components. Each tick it calls all the e
 
 ### Child Broadcasts:
 - **handle-logic** - Sent to entities to run their logic.
-  - @param object - An object containing a deltaT variable that is the time that's passed since the last tick.
+  - @param object - An object containing a delta variable that is the time that's passed since the last tick.
+- **handle-post-collision-logic** - Sent to entities to run logic that may depend upon collision responses.
+  - @param object - An object containing a delta variable that is the time that's passed since the last tick.
+- **logical-state** - Sent to entities when their logical state has been changed.
+  - @param object - An object a list of key/value pairs representing the owner's state (this value equals owner.state).
 
 ## JSON Definition
     {

@@ -81,6 +81,6 @@ This component controls the game camera deciding where and how it should move. T
       "transitionY": 400,
       // Optional. Sets how quickly the camera should pan to a new position in the vertical direction. Default is 600.
       
-      "threshold": 3,
+      "threshold": 3
       // Optional. Sets how many units the followed entity can move before the camera will re-center. Default is 1.
     }

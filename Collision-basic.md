@@ -42,7 +42,7 @@ Multiple collision components may be added to a single entity if distinct messag
         // Optional. Defaults to "rectangle".
         
         "offsetX": 0,
-        "offsetY": -120,
+        "offsetY": -120
         // Optional. Specifies the collision shape's position relative to the entity's x,y coordinates. Defaults to 0. Alternatively, can specify regX and regY values, which are determined from the top-right of the collision object.
       }],
       
