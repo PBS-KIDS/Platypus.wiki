@@ -91,7 +91,7 @@ This component is attached to entities that will appear in the game world. It re
 			"walking": {"frames": [0, 1, 2], "speed": 4},
 			"swing": {"frames": [3, 4, 5], "speed": 4}
 		  }
-      }
+      },
       
       "acceptInput": {
       	//Optional - What types of input the object should take. This component defaults to not accept any input.
