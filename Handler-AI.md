@@ -18,5 +18,5 @@ A component that handles updating ai components. Each tick it calls all the enti
 
 ## JSON Definition
     {
-      "type": "handler-ai",
+      "type": "handler-ai"
     }

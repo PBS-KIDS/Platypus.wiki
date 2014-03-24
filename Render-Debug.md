@@ -36,8 +36,8 @@ This component is attached to entities that will appear in the game world. It se
       "type": "render-debug",
       "acceptInput": {
       	//Optional - What types of input the object should take.
-      	"hover": false;
-      	"click": false; 
+      	"hover": false,
+      	"click": false 
       }, 
       "regX": 0,
       //Optional - The X offset from X position for the displayed shape. If you're using the AABB this is set automatically.

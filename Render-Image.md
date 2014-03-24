@@ -96,10 +96,10 @@ This component is attached to entities that will appear in the game world. It re
       "scaleX": 1,
       //Optional - The X scaling factor for the image.  Will default to 1.
       
-      "scaleY": 1
+      "scaleY": 1,
       //Optional - The Y scaling factor for the image.  Will default to 1.
       
-      "offsetZ": -1
+      "offsetZ": -1,
       //Optional - How much the z-index of the image should be relative to the entity's z-index. Will default to 0.
 
       "rotate": false,

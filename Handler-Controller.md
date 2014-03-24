@@ -29,5 +29,5 @@ This component handles capturing and relaying input information to the entities 
 
 ## JSON Definition
     {
-      "type": "handler-controller",
+      "type": "handler-controller"
     }

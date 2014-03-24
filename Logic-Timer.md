@@ -8,7 +8,7 @@ A timer that can used to trigger events. The timer can increment and decrement. 
 
 ### Listens for:
 - **handle-logic** - Handles the update for the timer. Increments or decrements the current time. If it's hit the max it stops the timer at the max. If it hits the alarm it sets it off. Sends an update message indicating the timer's current time for other components to use.
-  - @param data.deltaT (number) - The time passed since the last tick.
+  - @param data.delta (number) - The time passed since the last tick.
 - **set** - Set the time.
   - @param data.time (number) - The new value for the time.
 - **start** - Start the timer counting.
@@ -28,10 +28,10 @@ A timer that can used to trigger events. The timer can increment and decrement. 
 	  //Optional - The time when the alarm will trigger the alarm message. Defaults to undefined, which never triggers the alarm.
 	  "isInterval" : false,
 	  //Optional - Whether or not the alarm fires at intervals of the alarmTime. Defaults to false.
-	  "alarmMessage" : 'ding',
-	  //Optional - The message sent when the alarm goes off. Defaults to ''.
-	  "updateMessage" : '',
-	  //Optional - The message sent when the timer updates. Defaults to ''.
+	  "alarmMessage" : "ding",
+	  //Optional - The message sent when the alarm goes off. Defaults to an empty string.
+	  "updateMessage" : "",
+	  //Optional - The message sent when the timer updates. Defaults to an empty string.
 	  "on" : true,
 	  //Optional - Whether the alarm starts on. Defaults to true.
 	  "isIncrementing" : true,

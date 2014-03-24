@@ -23,10 +23,10 @@ A simple component that keeps count of something and sends messages each time th
     {
       "type": "counter",
       
-      "countMessage" : "coin-change-count"
+      "countMessage" : "coin-change-count",
       //Optional - An alternate message to change-count. Used in the case that you have two counters on the same entity and want to talk to a specific one.
       
-      "incrementMessage" : "coin-increment"
+      "incrementMessage" : "coin-increment",
       //Optional - An alternate message to increment-count. Used in the case that you have two counters on the same entity and want to talk to a specific one.
 
       "totalMessage" : "coin-change-total"

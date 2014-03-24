@@ -1,5 +1,5 @@
 # COMPONENT **render-tiles**
-This component handles rendering tile map backgrounds. When rendering the background, this component figures out what tiles are being displayed as caches them so they are rendered as one image rather than individually. As the camera moves, the cache is updated by blitting the relevant part of the old cached image into the new cached image and then rendering the tiles that have shifted into the camera's view into the cache.
+This component handles rendering tile map backgrounds. When rendering the background, this component figures out what tiles are being displayed and caches them so they are rendered as one image rather than individually. As the camera moves, the cache is updated by blitting the relevant part of the old cached image into the new cached image and then rendering the tiles that have shifted into the camera's view into the cache. For most use-cases, [[Tiled-Loader]] will handle this component's options and editing its definition properties should be unnecessary.
 
 ## Dependencies:
 - [createjs.EaselJS][link1] - This component requires the EaselJS library to be included for canvas functionality.
@@ -22,10 +22,30 @@ This component handles rendering tile map backgrounds. When rendering the backgr
     {
       "type": "render-tiles",
       
-      "spritesheet": 
-      //Required - The spritesheet for all the tile images.
+      "spritesheet": {
+      //Required. Defines an EaselJS sprite sheet to use for rendering the tiles. See http://www.createjs.com/Docs/EaselJS/SpriteSheet.html for the full specification.
+
+	      "images": ["example0", "example1"],
+	      //Required: An array of ids of the images from the asset list in config.js.
+	      
+	      "frames": {
+	      //Required: The dimensions of the tiles on the image and how to offset them around the tile position. The image is automatically cut up into pieces based on the dimensions. 
+                "width":  32,
+                "height": 32,
+                "regY":   0,
+                "regX":   0
+	      },
+	      
+	      "animations":{
+	      //Required: The list of tiles.
+			"tile-0": 0,
+			"tile-1": 1,
+			"tile-2": 2,
+			"tile-3": 3
+		  }
+      }
       
-      "imageMap" : [],
+      "imageMap" : [["tile-0","tile-0","tile-0","tile-0","tile-3"],["tile-2","tile-1","tile-2","tile-3","tile-3"]],
       //Required - This is a two dimensional array of the spritesheet indexes that describe the map that you're rendering.
 	  
 	  "scaleX" : 1,

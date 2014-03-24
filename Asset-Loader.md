@@ -28,7 +28,7 @@ This component loads a list of assets, wrapping PreloadJS functionality into a g
         {"id": "item-1",         "src": "images/item-1.png"},
         {"id": "item-2",         "src": "images/item-2.png"},
         {"id": "item-3",         "src": "images/item-3.png"}
-      ]
+      ],
       
       "progressBar": "progress-bar",
       // Optional. A DOM element id for a DIV that should be updated as assets are loaded.

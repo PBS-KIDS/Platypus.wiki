@@ -25,6 +25,6 @@ A component that handles the rendering of DOM elements. It creates a div element
       "className": "top-band",
       //Optional. Any standard properties of the element can be set by listing property names and their values. "className" is one example, but other element properties can be specified in the same way.
       
-      "onmousedown": "turn-green",
+      "onmousedown": "turn-green"
       //Optional. If specified properties begin with "on", it is assumed that the property is an event handler and the listed value is broadcast as a message on the entity where the message object is the event handler's event object.
     }

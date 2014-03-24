@@ -58,7 +58,7 @@ This component is attached to entities that will appear in the game world. It re
       "animationMap":{
       //Optional. If the animation sequence will change, this is required. This defines a mapping from either triggered messages or one or more states for which to choose a new animation to play. The list is processed from top to bottom, so the most important actions should be listed first (for example, a jumping animation might take precedence over an idle animation).
       
-          "standing": "default-animation"
+          "standing": "default-animation",
           // On receiving a "standing" message, or a "logical-state" where message.standing == true, the "default" animation will begin playing.
           
           "ground,moving": "walking",
@@ -67,7 +67,7 @@ This component is attached to entities that will appear in the game world. It re
           "ground,striking": "swing!",
           // Putting an exclamation after an animation name causes this animation to complete before going to the next animation. This is useful for animations that would look poorly if interrupted.
 
-          "default": "default-animation",
+          "default": "default-animation"
           // Optional. "default" is a special property that matches all states. If none of the above states are valid for the entity, it will use the default animation listed here.
       }  
 
@@ -95,8 +95,8 @@ This component is attached to entities that will appear in the game world. It re
       
       "acceptInput": {
       	//Optional - What types of input the object should take. This component defaults to not accept any input.
-      	"hover": false;
-      	"click": false; 
+      	"hover": false,
+      	"click": false
       },
       
       "pins": [{
@@ -119,10 +119,10 @@ This component is attached to entities that will appear in the game world. It re
       "scaleX": 1,
       //Optional - The X scaling factor for the image. Will default to 1.
       
-      "scaleY": 1
+      "scaleY": 1,
       //Optional - The Y scaling factor for the image. Will default to 1.
 
-      "offsetZ": -1
+      "offsetZ": -1,
       //Optional - How much the z-index of the animation should be relative to the entity's z-index. Will default to 0.
 
       "rotate": false,

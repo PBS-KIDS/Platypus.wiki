@@ -20,10 +20,13 @@ A component that enables an entity to be pushed.
 ## JSON Definition
     {
       "type": "logic-pushable",
-       "xPush" : .01,
-	  //Optional - The distance per millisecond this object can be pushed in x. Defaults to .01.
-	  "yPush" : .01,
-	  //Optional - The distance per millisecond this object can be pushed in y. Defaults to .01.
-	  "push" : .01
-	  //Optional - The distance per millisecond this object can be pushed in x and y. Overwritten by the more specific values xPush and yPush. Defaults to .01.
+      
+      "xPush" : 0.01,
+      //Optional - The distance per millisecond this object can be pushed in x. Defaults to .01.
+      
+      "yPush" : 0.01,
+      //Optional - The distance per millisecond this object can be pushed in y. Defaults to .01.
+      
+      "push" : 0.01
+      //Optional - The distance per millisecond this object can be pushed in x and y. Overwritten by the more specific values xPush and yPush. Defaults to .01.
     }
