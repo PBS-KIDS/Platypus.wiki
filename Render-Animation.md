@@ -69,7 +69,7 @@ This component is attached to entities that will appear in the game world. It re
 
           "default": "default-animation"
           // Optional. "default" is a special property that matches all states. If none of the above states are valid for the entity, it will use the default animation listed here.
-      }  
+      },
 
       "spriteSheet": {
       //Required. Defines an EaselJS sprite sheet to use for rendering. See http://www.createjs.com/Docs/EaselJS/SpriteSheet.html for the full specification.

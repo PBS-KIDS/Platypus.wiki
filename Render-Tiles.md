@@ -43,7 +43,7 @@ This component handles rendering tile map backgrounds. When rendering the backgr
 			"tile-2": 2,
 			"tile-3": 3
 		  }
-      }
+      },
       
       "imageMap" : [["tile-0","tile-0","tile-0","tile-0","tile-3"],["tile-2","tile-1","tile-2","tile-3","tile-3"]],
       //Required - This is a two dimensional array of the spritesheet indexes that describe the map that you're rendering.
