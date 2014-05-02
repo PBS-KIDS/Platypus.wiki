@@ -20,9 +20,8 @@ These components listen for a `handle-controller` event every tick. Currently th
 
 * [[Dom-Element]]
 * [[Entity-Controller]]
-* [[Render-Animation]]
+* [[Render-Sprite]]
 * [[Render-Debug]]
-* [[Render-Image]]
 
 ## Logic Components
 These components listen for a `handle-logic` event every tick. 
@@ -65,10 +64,9 @@ These components listen for a `handle-render` event every tick or rely on compon
 
 * [[audio]]
 * [[dom-element]]
-* [[render-animation]]
+* [[render-sprite]]
 * [[render-debug]]
 * [[render-destroy-me]]
-* [[render-image]]
 * [[render-tiles]]
 * [[voice-over]]
 

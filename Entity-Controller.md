@@ -19,7 +19,7 @@ This component listens for input messages triggered on the entity and updates th
 - **[Messages specified in definition]** - Listens for additional messages and on receiving them, sets the appropriate state and broadcasts the associated message on the next `handle-controller` message. These messages come in pairs and typically have the form of "keyname:up" and "keyname:down" specifying the current state of the input.
   
 ### Local Broadcasts:
-- **mouse:mouse-left:down, mouse:mouse-left:up, mouse:mouse-middle:down, mouse:mouse-middle:up, mouse:mouse-right:down, mouse:mouse-right:up** - This component triggers the state of mouse inputs on the entity if a render component of the entity accepts mouse input (for example [[Render-Animation]]).
+- **mouse:mouse-left:down, mouse:mouse-left:up, mouse:mouse-middle:down, mouse:mouse-middle:up, mouse:mouse-right:down, mouse:mouse-right:up** - This component triggers the state of mouse inputs on the entity if a render component of the entity accepts mouse input (for example [[Render-Sprite]]).
   - @param message (DOM Event object) - The original mouse event object is passed along with the control message.
 - **north, north-northeast, northeast, east-northeast, east, east-southeast, southeast, south-southeast, south, south-southwest, southwest, west-southwest, west, west-northwest, northwest, north-northwest** - If the soft joystick is enabled on this component, it will broadcast these directional messages if the joystick is in use.
   - @param message (DOM Event object) - Mirrors the mouse event object that moved the joystick.
@@ -48,7 +48,7 @@ This component listens for input messages triggered on the entity and updates th
         // custom input messages can be fired on this entity from other entities, allowing for on-screen input buttons to run through the same controller channel as other inputs.
         
         "mouse:left-button": "bounce"
-        // The controller can also handle mouse events on the entity if the entity's render component triggers mouse events on the entity (for example, the `render-animation` component).
+        // The controller can also handle mouse events on the entity if the entity's render component triggers mouse events on the entity (for example, the `render-sprite` component).
       },
 	  
 	  "joystick":{
