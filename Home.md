@@ -14,7 +14,8 @@ Platypus facilitates rapid creation and deployment of new 2D platformer games us
 
 ## Key Features
 
-* Deploy on 
+* Deploy on any HTML5 platform supported by SpringRoll
+* Multi-platform support
 * Automatic scaling
 * Touch and keyboard input
 * Component-based development model
