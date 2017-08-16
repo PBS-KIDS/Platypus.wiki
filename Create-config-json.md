@@ -1,4 +1,4 @@
-The Platypus configuration is the central configuration file in the engine. If you start with the Platypus template as described in [[Build-Instructions]], it can be found in "src/config/" with Platypus-specific settings in a "platypus" subfolder.
+The Platypus configuration is the central configuration for the game and uses [SpringRoll's Config System](https://github.com/SpringRoll/SpringRoll/wiki/Config-System). If you start with the Platypus template as described in [[Build-Instructions]], it can be found in "src/config/" with Platypus-specific settings in a "platypus" subfolder.
 
 Its structure takes the following form:
 
@@ -9,7 +9,7 @@ Its structure takes the following form:
               "scenes": {},
               "spriteSheets": {}
           },
-          "sounds": {} // Platypus uses the SpringRoll audio system and syntax for audio assets.
+          "sounds": {}
       }
 
 ## Entities
