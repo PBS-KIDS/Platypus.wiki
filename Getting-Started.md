@@ -8,4 +8,4 @@ To get an example game up and running, check out [[Build-Instructions]].
 
 ### Making A Game
 
-After you've edited the example level, you'll want to get started implementing more functionality, adding your own assets and testing your game. The next logical place to look for information is the [Game Structure](Game-Structure) article. After you've read that, you can find examples of how to use all the different aspects of the framework in the [Guides](guides) section, as well as documentation on the various framework components in the [Reference](http://platypus.gopherwoodstudios.com/).
+After you've edited the example level, you'll want to get started implementing more functionality, adding your own assets and testing your game. The next logical place to look for information is the [Game Structure](Game-Structure) article. After you've read that, you can find examples of how to use all the different aspects of the framework in the [Guides](guides) section, as well as documentation on the various framework components in the [Reference](http://gopherwood.github.io/Platypus/modules/platypus.html).
