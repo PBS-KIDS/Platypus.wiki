@@ -4,19 +4,25 @@ To construct a scene, create a JSON file. Then add the scene to the 'scenes' fol
 
 Below is an example 'scene-layer-1.json' file:
 
-	{
-		"layers":[
-			{
-				"type": "action-layer",
-				"properties": {
-				    "level": "level-1"
-				}
-			},
-			{"type": "touch-interface-layer"},
-			{"type": "desktop-interface-layer"}
-		]
-	}
+    {
+        "layers":[{
+            "type": "action-layer",
+                "properties": {
+                    "level": "level-1"
+                }
+            },
+            {"type": "interface-layer"}
+        ]
+    }
 
 Once you've added all the layers into the file your scene is ready to be loaded.
 
-If you want to set the first scene that is loaded, you can set **initialScene** in the global.json file to the id of the scene you want as described in [[Create-Config-JSON]].
+To set the first scene that is loaded, you can set **state** in `main.js` under the application options as shown here:
+
+        app = new Application({
+            name: "PlatypusGame",
+            canvasId: "stage",
+            configPath: "assets/config/config.json",
+            display: Display,
+            state: "first-scene-to-load"
+        })
