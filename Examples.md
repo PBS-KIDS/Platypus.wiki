@@ -1,4 +1,4 @@
-These are source code for example games that use Platypus. Be sure to check out the [Platypus Showcase](wiki/showcase) for more games.
+These are source code for example games that use Platypus. Be sure to check out the [Platypus Showcase](Showcase) for more games.
 
 #### SpringRoll Platypus Examples
 There are no examples with source code yet!
