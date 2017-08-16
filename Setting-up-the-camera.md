@@ -1,10 +1,10 @@
-# Basic Overview
 The [Camera](http://platypus.gopherwoodstudios.com/classes/platypus.components.Camera.html) component determines what area of the game world that the player sees. In addition, the camera's view port can limit logic and collision processing to make the game run faster and more efficiently.
 
 The options that determine how the game appears on the screen and how the in-game camera behaves are set in the Camera component's definition.
 
-#Setting up the Camera Component
+## Setting up the Camera Component
 Including the Camera component in a Scene layer will look something like this:
+
     {
         "id": "action-layer",
         "components": [
@@ -20,6 +20,7 @@ Including the Camera component in a Scene layer will look something like this:
             {"type": "TiledLoader"}
         ]
     }
+
 There are several settings that determine the position and amount of game world shown:
 
 * `top` and `left` determine the initial camera position in world coordinates.
@@ -28,7 +29,7 @@ There are several settings that determine the position and amount of game world 
 
 In the above example, the position is of no concern, because we will be using the [TiledLoader](http://platypus.gopherwoodstudios.com/classes/platypus.components.TiledLoader.html) component to set up the position and behavior of the camera as described below.
 
-##Camera Behavior
+### Camera Behavior
 There are several options that determine the behavior of the camera. The camera several view modes. The default basic mode is "static". While in this mode, the camera is set to show a particular view port position of the world and will not change unless explicitly moved.
 
 The "locked" and "forward" modes are given an entity to "lock" on. Once set, the camera keeps the chosen entity centered in the view port. Thus, if the entity moves through the world, so does the camera. This mode is useful for top-down or isometric games to keep the hero in the center of the action.
@@ -36,6 +37,7 @@ The "locked" and "forward" modes are given an entity to "lock" on. Once set, the
 Lastly, the "bounding" mode also follows an entity, but only moves if the chosen entity leaves a given bounding box around the entity. This is useful for 2d platforms where the hero may jump, but the camera shouldn't move up immediately - only if the hero continues to move up beyond the initial jump.
 
 The Camera component listens for a "follow" message on the scene layer to set the mode and follow an entity. One component that broadcasts this message is the TiledLoader, if one of the entities it loads has a 'camera' property. For example, we may have a hero that looks something like this:
+
     {
         "id": "hero",
         "components":[...],
