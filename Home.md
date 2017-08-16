@@ -2,7 +2,7 @@ Platypus facilitates rapid creation and deployment of new 2D platformer games us
 
  * [Getting Started](wiki/getting-started)
  * [Guides](wiki/guides)
- * [Reference](http://platypus.gopherwoodstudios.com/)
+ * [Reference](http://gopherwood.github.io/Platypus/modules/platypus.html)
  * [Examples](wiki/Examples)
  * [Showcase](wiki/showcase)
 
