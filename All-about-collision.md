@@ -1,4 +1,4 @@
-#Getting Started
+## Getting Started
 These are the key components that work together to cause collisions in a game:
 
 * [HandlerCollision](http://platypus.gopherwoodstudios.com/classes/platypus.components.HandlerCollision.html) typically resides at the topmost entity layer and manages detecting collisions for all entities containing any of the following components.
@@ -23,7 +23,7 @@ To get everything set up, start by adding a `HandlerCollision` component to the 
 
 Note that in addition to the components described above, the topmost layer also includes a `HandlerController` so the "hero" can respond to input, `HandlerRender` to render the entities, and an `EntityContainer` with a few entities that will soon become collidable.
 
-#Colliding Entities
+## Colliding Entities
 Now that the `HandlerCollision` component is prepared, we can attach a collision component to our entities. Adding a `CollisionBasic` component to our hero may look something like this:
 
     {
@@ -44,7 +44,7 @@ At a minimum, define the `collisionType` of the entity as shown above. Defining 
 
 Now that collision types have been defined on the entities, we can define their behavior when they collide. There are two types of collisions: solid collisions which prevent the entities from occupying the same world space and soft collisions which allow the entities to overlap.
 
-##Solid Collisions
+### Solid Collisions
 To set up a solid collision, we need to specify the solid collision on either of the two entities involved. In this example, we want the hero to collide with block entities. Additionally, we do not want block entities to overlap each other, so they should collide against other entities of their type as well. To do this, we list the solid collision types on the block entity. Note that this list is a list of collision types not a list of entity types. Adding this information will give us a block entity that looks something like this:
 
     {
@@ -69,7 +69,7 @@ Note that the default 'hit-by' collision messages are triggered on both entities
 
 In addition to messages being triggered, both entities will not overlap one another. If their logic components request that their new positions overlap, the `CollisionBasic` component will move them into adjacent locations instead.
 
-##Soft Collisions
+### Soft Collisions
 Soft collisions are defined in a similar way to solid collisions. Unlike solid collisions, soft collisions are one-way, so if both entities need to be aware of colliding with the other, the soft collision must be listed in both entities' definitions. In this example, we want the exit-door entity to be aware of the presence of the hero, so its definition may look like this:
 
     {
@@ -92,10 +92,10 @@ In this case the door list a single collision type "hero" and will trigger "occu
 
 Also of note in this example is the "immobile" property being set to true. Setting this property to true for a `CollisionBasic` component can greatly increase the performance of collision checks if the entity will never change locations.
 
-#Handling the Tile Map
+## Handling the Tile Map
 The above covers all entity-on-entity collisions, but another key solid collision is the map itself. Fortunately most of this is handled by the `TiledLoader` component when maps are created in Tiled. For an overview of creating Tiled maps, including collision layers (that become entities with a `CollisionTiles` component), check out the [[Use-Tiled]] guide.
 
-#Efficient Collision Processing
+## Efficient Collision Processing
 In order to keep collision processing quick, the `HandlerCollision` only runs tests on the visible view port as determined by a `Camera` component (see [[Setting-Up-The-Camera]]). If an entity should run collision tests even when outside the viewable area of the world, the entity should have an "alwaysOn" property set to `true` as shown below:
 
     {
